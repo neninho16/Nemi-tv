@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.NemiTV" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/nemi_bg</item>
+        <item name="android:statusBarColor">@color/nemi_bg</item>
+        <item name="android:navigationBarColor">@color/nemi_bg</item>
+        <item name="android:colorPrimary">@color/nemi_cyan</item>
+        <item name="android:colorAccent">@color/nemi_cyan</item>
+    </style>
+</resources>
